@@ -8,15 +8,15 @@ Each linked spec demonstrates the following features in active tests. Commented-
 
 | # | Spec | Playwright concepts demonstrated |
 | --- | --- | --- |
-| 1 | [Roles](tests/playwright-concepts/1-getByRole.spec.ts) | `getByRole` for headings, lists, items, buttons, and links; scoped locators; `all()`; visibility and URL assertions. |
-| 2 | [Text](tests/playwright-concepts/2-getByText.spec.ts) | `getByText`; `first()`; visible and hidden assertions; `textContent()`; input validation. |
-| 3 | [Labels](tests/playwright-concepts/3-getByLabel.spec.ts) | `getByLabel` and form `fill()`. |
-| 4 | [Test IDs](tests/playwright-concepts/4-getByTestId.spec.ts) | `getByTestId`, click actions, and visibility assertions for cookie controls. |
-| 5 | [CSS locators](tests/playwright-concepts/5-getByLocators-css.spec.ts) | CSS ID, class, and child selectors; locator chaining; text and visibility checks. |
-| 6 | [Locator relationships](tests/playwright-concepts/6-getByLocators-childrenParents.spec.ts) | Child and parent locators; `first()`, `last()`, `nth()`, and `all()`. |
-| 7 | [Keyboard actions](tests/playwright-concepts/7-keyboardActions-fillPress.spec.ts) | `fill()`, `type()`, `press()`, and keyboard key actions. |
-| 8 | [Click options](tests/playwright-concepts/8-keyboardActions-rightClickOptions.spec.ts) | Right-click, click position and modifier options, and multiple-selection assertions. |
-| 9 | [Form controls](tests/playwright-concepts/9-selectListBoxOptions.spec.ts) | Checkbox `check()` and `uncheck()`; single and multiple `selectOption()`; selection assertions. |
+| 1 | [Roles](tests/playwright-concepts/01-getByRole.spec.ts) | `getByRole` for headings, lists, items, buttons, and links; scoped locators; `all()`; visibility and URL assertions. |
+| 2 | [Text](tests/playwright-concepts/02-getByText.spec.ts) | `getByText`; `first()`; visible and hidden assertions; `textContent()`; input validation. |
+| 3 | [Labels](tests/playwright-concepts/03-getByLabel.spec.ts) | `getByLabel` and form `fill()`. |
+| 4 | [Test IDs](tests/playwright-concepts/04-getByTestId.spec.ts) | `getByTestId`, click actions, and visibility assertions for cookie controls. |
+| 5 | [CSS locators](tests/playwright-concepts/05-getByLocators-css.spec.ts) | CSS ID, class, and child selectors; locator chaining; text and visibility checks. |
+| 6 | [Locator relationships](tests/playwright-concepts/06-getByLocators-childrenParents.spec.ts) | Child and parent locators; `first()`, `last()`, `nth()`, and `all()`. |
+| 7 | [Keyboard actions](tests/playwright-concepts/07-keyboardActions-fillPress.spec.ts) | `fill()`, `type()`, `press()`, and keyboard key actions. |
+| 8 | [Click options](tests/playwright-concepts/08-keyboardActions-rightClickOptions.spec.ts) | Right-click, click position and modifier options, and multiple-selection assertions. |
+| 9 | [Form controls](tests/playwright-concepts/09-selectListBoxOptions.spec.ts) | Checkbox `check()` and `uncheck()`; single and multiple `selectOption()`; selection assertions. |
 | 10 | [Element state](tests/playwright-concepts/10-toBeVisibleEnabled.spec.ts) | `toBeVisible()` and `toBeEnabled()` assertions around an interaction. |
 | 11 | [Cookies](tests/playwright-concepts/11-cookies.spec.ts) | Browser-context `addCookies()`, page reload, and cookie-banner assertion. |
 | 12 | [Stored form data](tests/playwright-concepts/12-simpleStorage.spec.ts) | Saving form values, reloading, and asserting persisted input values. |
@@ -61,7 +61,7 @@ Each linked spec demonstrates the following features in active tests. Commented-
 
 | # | Spec | Workflow and Playwright techniques |
 | --- | --- | --- |
-| 1 | [Map search and screenshot](tests/maps/ARLO-MAPS.spec.ts) | Search a map and assert five results; test tags, per-test timeout, filtered test-ID locators, `pressSequentially()`, `expect.poll()` for map stability, and a masked screenshot assertion with image-difference tolerances. |
+| 1 | [Map search and screenshot](tests/maps/33-ArloMAPS.spec.ts) | Search a map and assert five results; test tags, per-test timeout, filtered test-ID locators, `pressSequentially()`, `expect.poll()` for map stability, and a masked screenshot assertion with image-difference tolerances. |
 
 The examples use a small local practice app, the hosted Toolshop demo, and other public sites. They are learning examples rather than exhaustive coverage of those applications.
 
@@ -102,6 +102,4 @@ npx playwright test
 
 ## Test run evidence
 
-The saved [Playwright HTML report](latest-test-run.html) records **116 passed, 5 skipped, and 0 failed** tests from a 121-test run. It is a snapshot of that run; later test runs do not update it automatically.
-
-GitHub's file view shows the HTML source. Download the file and open it in a browser to view the report as a page.
+The saved [Playwright test run PDF](latest-test-run.pdf) is a snapshot of a test run; later runs do not update it automatically. Download or open the PDF to view the results.
