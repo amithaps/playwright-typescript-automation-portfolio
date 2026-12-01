@@ -1,0 +1,11 @@
+{
+  "productA": {
+    "name": "Combination Pliers"
+  },
+  "productB": {
+    "name": "Bolt Cutters"
+  },
+  "productC": {
+    "name": "Claw Hammer"
+  }
+}

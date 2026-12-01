@@ -1,0 +1,16 @@
+ npm -i init
+  npm install typescript @types/node --save-dev
+  
+  PS C:\Users\amith\cypress_automation> npx tsc --init --rootDir src --outDir build --esModuleInterop --resolveJsonModule --lib es6 --module commonjs --allowJs true --noImplicitAny true
+  
+  npx tsc
+  
+  npm install cypress@latest --save-dev
+  
+  npm install-scripts approve cypress (for wanring: npm warn install-scripts   cypress@15.19.0 (postinstall: node dist/index.js --exec install)
+  
+  npm rebuild cypress
+  
+  npx cypress verify
+  
+  npx cypress open

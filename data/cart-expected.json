@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "Item": "Slip Joint Pliers",
+      "Quantity": "1",
+      "Price": "$9.17",
+      "Total": "$9.17"
+    },
+    {
+      "Item": "Hammer",
+      "Quantity": "1",
+      "Price": "$12.58",
+      "Total": "$12.58"
+    }
+  ],
+  "sumTotal": "$21.75"
+}

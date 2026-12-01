@@ -1,0 +1,6 @@
+{
+  "existingSearch": "Combination Pliers",
+  "missingSearch": "zzzz-no-such-tool-98765",
+  "filterCategory": "Hammer",
+  "expectedHammerCount": 7
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+blob-report/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Others
+/PLAN.md
+/PROGRESS.md
+/AGENTS.md
+/notes/
+/ts/
+/debug.log
