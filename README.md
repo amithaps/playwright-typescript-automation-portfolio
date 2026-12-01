@@ -1,6 +1,6 @@
 # Playwright + TypeScript Test Portfolio
 
-This repository is a hands-on collection of Playwright Test exercises and framework examples. I use it to demonstrate my knowledge of UI and API automation, page objects, custom fixtures, authentication, parallel workers, and test data cleanup. It is **not a complete test solution** for Toolshop or the other sites used in the exercises.
+This repository is a hands-on collection of Playwright concepts and framework examples. I use it to demonstrate my knowledge of UI and API automation, page objects, custom fixtures, authentication, parallel workers, and test data cleanup. It is **not a complete test solution** for Toolshop or the other sites used in the exercises.
 
 ## Playwright concepts
 
